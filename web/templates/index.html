@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>ROS Code Checker</h2>
+
+<form method="POST" enctype="multipart/form-data">
+  <input type="file" name="zipfile" required>
+  <button type="submit">Check Code</button>
+</form>
+
+{% if report %}
+<pre>{{ report }}</pre>
+<a href="/simulate">Run Simulation</a>
+{% endif %}
+
+</body>
+</html>
